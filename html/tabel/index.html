@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Tabel</title>
+    </head>
+    <body>
+        <h1>Belajar Membuat Tabel</h1>
+
+        <h4>Tabel Standar</h4>
+
+        <table border="1"> 
+            <!-- atribut border untuk memberi garis batas -->
+            <!-- tr, untuk baris -->
+            <!-- td, untuk data (kolom) -->
+            <!-- th, untuk header // header otomatis bold -->
+            <tr>
+                <td>1</td>
+                <td>2</td>
+                <td>3</td>
+            </tr>
+            <tr>
+                <td>4</td>
+                <td>5</td>
+                <td>6</td>
+            </tr>
+        </table>
+
+        <h4>Tabel dengan Header</h4>
+
+        <table border="1">
+            <tr>
+                <th>Senin</th>
+                <td>10.00</td>
+                <td>12.00</td>
+                <td>14.00</td>
+            </tr>
+            <tr>
+                <th>Selasa</th>
+                <td>10.00</td>
+                <td>12.00</td>
+                <td>14.00</td>
+            </tr>
+            <tr>
+                <th>Rabu</th>
+                <td>10.00</td>
+                <td>12.00</td>
+                <td>14.00</td>
+            </tr>
+        </table>
+        <br/>
+
+        <table border="1">
+            <th>Senin</th>
+            <th>Selasa</th>
+            <th>Rabu</th>
+            <tr>
+                <td>10.00</td>
+                <td>10.00</td>
+                <td>10.00</td>
+            </tr>
+            <tr>
+                <td>12.00</td>
+                <td>12.00</td>
+                <td>12.00</td>
+            </tr>
+            <tr>
+                <td>14.00</td>
+                <td>14.00</td>
+                <td>14.00</td>
+            </tr>
+        </table>
+        <br/>
+
+        <table border="1">
+            <th></th>
+            <th>Senin</th>
+            <th>Selasa</th>
+            <th>Rabu</th>
+            <tr>
+                <th>10.00</th>
+                <td>sarapan</td>
+                <td>-</td>
+                <td>sarapan</td>
+            </tr>
+            <tr>
+                <th>12.00</th>
+                <td>solat dzuhur</td>
+                <td>main bola</td>
+                <td>ibadah</td>
+            </tr>
+            <tr>
+                <th>14.00</th>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+        </table>
+
+        <h4>Alokasi Kolom</h4>
+
+        <!-- rowspan, atribut untuk mengambil panjang baris yang ingin diisi -->
+        <!-- colspan, atribut untuk mengambil panjang kolom yang ingin diisi -->
+        <table border="1">
+            <th></th>
+            <th>Senin</th>
+            <th>Selasa</th>
+            <tr>
+                <th>10.00</th>
+                <td>berangkat sekolah</td>
+                <td>berangkat olahraga</td>
+            </tr>
+            <tr>
+                <th rowspan="2">12.00</th>
+                <td colspan="2">makan siang</td>
+            </tr>
+            <tr>
+                <td colspan="2">solat dzuhur</td>
+            </tr>
+        </table>
+    </body>
+</html>

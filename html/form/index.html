@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Form</title>
+    </head>
+    <body>
+        <form>
+            Nama panjang: <input type="text"><br/>
+            Umur: <input type="text"><br/>
+            Password: <input type="password"><br/>
+
+            <!-- Radio, hanya bisa pilih salah satu -->
+            <h4>WNI: Radio</h4>
+            <input type="radio" name="wni" value="ya"><label for="ya">ya</label><br/>
+            <input type="radio" name="wni" value="tidak"><label for="tidak">tidak</label><br/>
+
+            <!-- Checkbox, bisa pilih lebih dari 1 -->
+            <h4>Musik: Checkbox</h4>
+            <input type="checkbox" name="musik" value="dangdut"><label for="dangdut">dangdut</label><br/>
+            <input type="checkbox" name="musik" value="pop"><label for="pop">pop</label><br/>
+
+            <!-- Prodi -->
+            <h4>Prodi: Dropdown</h4>
+            Prodi: 
+            <select name="prodi">
+                <option value="matematika">matematika</option>
+                <option value="fisika">fisika</option>
+                <option value="biologi">biologi</option>
+            </select><br/>
+            <input type="button" name="submit" value="submit">
+        </form>
+    </body>
+</html>

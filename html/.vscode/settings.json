@@ -1,0 +1,6 @@
+{
+    "window.zoomLevel": 1,
+    "editor.fontSize": 14,
+    "liveServer.settings.CustomBrowser": "chrome",
+    "editor.wordWrap": "on", // untuk membuat kode yang terpotong pindah ke bawah sesuai layar tab
+}
